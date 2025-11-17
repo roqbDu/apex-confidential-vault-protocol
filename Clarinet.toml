@@ -1,0 +1,23 @@
+[project]
+name = "apex-confidential-vault-protocol"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+cache_dir = "/home/runner/workspace/apex-confidential-vault-protocol/./.requirements"
+boot_contracts = ["pox", "costs-v2", "bns"]
+[contracts.apex-confidential-vault-protocol]
+path = "contracts/apex-confidential-vault-protocol.clar"
+
+[repl]
+costs_version = 2
+parser_version = 2
+
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
